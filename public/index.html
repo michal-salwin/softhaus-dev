@@ -529,12 +529,14 @@
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <footer>
   <div class="wrap mono">
-    <span>© 2025 <a href="/">finecraft.dev</a></span>
+    <span>© <span class="yr">2026</span> <a href="/">finecraft.dev</a></span>
     <span><span class="t-en">Crafted with care in Poland</span><span class="t-pl">Tworzone z pasją w Polsce</span></span>
   </div>
 </footer>
 
 <script>
+  document.querySelectorAll('.yr').forEach(e => e.textContent = new Date().getFullYear());
+
   // ── Language switcher ──
   const savedLang = localStorage.getItem('lang') || (/^pl\b/i.test(navigator.language) ? 'pl' : 'en');
   const META = {
