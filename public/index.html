@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Finecraft.dev — Software House in Poland</title>
-  <meta name="description" content="A small, independent software house in Poland. We design, build, and ship mobile and web apps. Makers of Let's Settle Up, FestPin, and Safe Game.">
+  <meta name="description" content="Finecraft is a software house based in Poland. We build custom software: mobile and web apps, business systems, backends, and integrations. Makers of Let's Settle Up, FestPin, and Safe Game.">
   <meta name="keywords" content="software house, mobile apps, Flutter, app development, Poland, Let's Settle Up, FestPin, Safe Game">
   <meta name="author" content="Finecraft">
   <link rel="canonical" href="https://finecraft.dev/">
@@ -13,7 +13,7 @@
   <meta property="og:type"        content="website">
   <meta property="og:url"         content="https://finecraft.dev/">
   <meta property="og:title"       content="Finecraft.dev — Software House in Poland">
-  <meta property="og:description" content="A small, independent software house in Poland. We design, build, and ship mobile and web apps. Makers of Let's Settle Up, FestPin, and Safe Game.">
+  <meta property="og:description" content="Finecraft is a software house based in Poland. We build custom software: mobile and web apps, business systems, backends, and integrations. Makers of Let's Settle Up, FestPin, and Safe Game.">
   <meta property="og:image"       content="https://finecraft.dev/assets/og-image.png">
   <meta property="og:image:width"  content="1200">
   <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
   <!-- Twitter / X -->
   <meta name="twitter:card"        content="summary_large_image">
   <meta name="twitter:title"       content="Finecraft.dev — Software House in Poland">
-  <meta name="twitter:description" content="A small, independent software house in Poland. Makers of Let's Settle Up, FestPin, and Safe Game.">
+  <meta name="twitter:description" content="Software house based in Poland. Custom mobile, web, and backend development. Makers of Let's Settle Up, FestPin, and Safe Game.">
   <meta name="twitter:image"       content="https://finecraft.dev/assets/og-image.png">
 
   <!-- hreflang -->
@@ -50,7 +50,7 @@
     "name": "Finecraft",
     "url": "https://finecraft.dev",
     "logo": "https://finecraft.dev/assets/og-image.png",
-    "description": "Boutique software house from Poland crafting mobile apps and web products.",
+    "description": "Software house from Poland building custom software: mobile and web applications, business systems, backends, and integrations.",
     "email": "contact@finecraft.dev",
     "foundingLocation": { "@type": "Place", "addressCountry": "PL" },
     "sameAs": [],
@@ -183,7 +183,7 @@
     }
     @keyframes blink { 50% { opacity: 0; } }
     .hero-meta { margin-top: 1.5rem; color: var(--text-3); }
-    .lead { margin-top: 2rem; max-width: 46ch; font-size: 1.1875rem; color: var(--text-2); }
+    .lead { margin-top: 2rem; max-width: 60ch; font-size: 1.1875rem; color: var(--text-2); }
 
     /* ls -la index */
     .ls { margin-top: clamp(2.5rem, 6vw, 4rem); border: 1px solid var(--line); background: var(--bg-2); }
@@ -206,6 +206,25 @@
     .sec-head::after { content: ''; flex: 1; height: 1px; background: var(--line); }
     .sec-head .acc { font-weight: 700; }
     .sec-head h2 { font: inherit; color: var(--text); }
+
+    /* ── SERVICES ── */
+    #services { margin-top: clamp(3rem, 7vw, 5rem); margin-bottom: clamp(3rem, 7vw, 5rem); }
+    .svc-grid { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); background: var(--bg-2); }
+    .svc { padding: 1.5rem 1.4rem 1.75rem; border-right: 1px solid var(--line); }
+    .svc:last-child { border-right: 0; }
+    .svc-path { color: var(--text-3); margin-bottom: 1.1rem; }
+    .svc h3 { font-family: var(--mono); font-size: 1.0625rem; font-weight: 700; color: var(--text); line-height: 1.3; margin-bottom: .6rem; }
+    .svc p { color: var(--text-2); font-size: 1rem; line-height: 1.6; }
+    @media (max-width: 900px) {
+      .svc-grid { grid-template-columns: 1fr 1fr; }
+      .svc:nth-child(2) { border-right: 0; }
+      .svc:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    }
+    @media (max-width: 560px) {
+      .svc-grid { grid-template-columns: 1fr; }
+      .svc { border-right: 0; border-bottom: 1px solid var(--line); }
+      .svc:last-child { border-bottom: 0; }
+    }
 
     /* ── PROJECT PANEL ── */
     .entry { margin-top: clamp(1.5rem, 3vw, 2.5rem); }
@@ -343,6 +362,7 @@
   <div class="wrap">
     <nav class="tabs" aria-label="Main">
       <a href="#" class="logo" aria-label="finecraft.dev"><span class="logo-mark" aria-hidden="true"></span>finecraft<span class="tld">.dev</span></a>
+      <a href="#services" class="tab work"><span class="t-en">services/</span><span class="t-pl">usługi/</span></a>
       <a href="#work" class="tab work">apps/</a>
       <a href="#contact" class="tab"><span class="t-en">contact</span><span class="t-pl">kontakt</span></a>
     </nav>
@@ -357,11 +377,11 @@
 <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
 <section class="hero wrap">
   <p class="prompt" aria-hidden="true"><span class="acc">~/finecraft $</span>whoami</p>
-  <h1 class="t-en">We build apps people <em>want</em> to use.<span class="caret" aria-hidden="true"></span></h1>
-  <h1 class="t-pl">Tworzymy aplikacje, z których <em>chce się</em> korzystać.<span class="caret" aria-hidden="true"></span></h1>
-  <p class="hero-meta mono"># software house · <span class="t-en">mobile &amp; web · made in Poland</span><span class="t-pl">mobile i web · prosto z Polski</span></p>
-  <p class="lead t-en">We're a small, independent studio. We design and build mobile and web apps, ship them, and keep working on them after launch.</p>
-  <p class="lead t-pl">Jesteśmy małą firmą programistyczną. Projektujemy i piszemy aplikacje mobilne oraz serwisy internetowe. Nie kończymy pracy na publikacji w sklepie, tylko dalej je rozwijamy.</p>
+  <h1 class="t-en">We build software people <em>want</em> to use.<span class="caret" aria-hidden="true"></span></h1>
+  <h1 class="t-pl">Tworzymy oprogramowanie, z którego <em>chce się</em> korzystać.<span class="caret" aria-hidden="true"></span></h1>
+  <p class="hero-meta mono"># software house · <span class="t-en">custom software · made in Poland</span><span class="t-pl">oprogramowanie na zamówienie · prosto z Polski</span></p>
+  <p class="lead t-en">Finecraft is a software house based in Poland. We build custom software: mobile and web applications, business systems, backends, and integrations with the tools you already use. We own the whole project: analysis, architecture, code, deployment, and maintenance after launch. Below are three products we built and still run ourselves.</p>
+  <p class="lead t-pl">Finecraft to software house z Polski. Tworzymy oprogramowanie na zamówienie: aplikacje mobilne i webowe, systemy dla firm, backend oraz integracje z narzędziami, z których już korzystasz. Odpowiadamy za cały projekt, czyli za analizę, architekturę, kod, wdrożenie i utrzymanie po premierze. Poniżej trzy produkty, które zbudowaliśmy i nadal rozwijamy na własny rachunek.</p>
 
   <nav class="ls mono" aria-label="Projects">
     <div class="ls-cmd"><span class="acc">$</span> <b>ls -la apps/</b> <span class="t-en"># shipped products</span><span class="t-pl"># wydane aplikacje</span></div>
@@ -373,8 +393,34 @@
 </section>
 
 <!-- ═══════════════════════════ WORK ═══════════════════════════ -->
+<section id="services" class="wrap">
+  <div class="sec-head mono"><span class="acc">01</span><h2><span class="t-en">services/</span><span class="t-pl">usługi/</span></h2><span class="t-en">// what we do</span><span class="t-pl">// czym się zajmujemy</span></div>
+  <div class="svc-grid">
+    <div class="svc">
+      <div class="svc-path mono"><span class="acc">./</span>mobile/</div>
+      <h3><span class="t-en">Mobile apps</span><span class="t-pl">Aplikacje mobilne</span></h3>
+      <p class="t-en">iOS and Android apps, from prototype to release on the App Store and Google Play.</p><p class="t-pl">Aplikacje na iOS i Androida, od prototypu po publikację w App Store i Google Play.</p>
+    </div>
+    <div class="svc">
+      <div class="svc-path mono"><span class="acc">./</span>web/</div>
+      <h3><span class="t-en">Web applications</span><span class="t-pl">Aplikacje webowe</span></h3>
+      <p class="t-en">Websites, customer portals, admin panels, and PWAs that run in any browser.</p><p class="t-pl">Serwisy, portale dla klientów, panele administracyjne i aplikacje PWA działające w każdej przeglądarce.</p>
+    </div>
+    <div class="svc">
+      <div class="svc-path mono"><span class="acc">./</span>backend/</div>
+      <h3><span class="t-en">Backend &amp; integrations</span><span class="t-pl">Backend i integracje</span></h3>
+      <p class="t-en">APIs, databases, payments, and integrations with the systems your business already runs on.</p><p class="t-pl">API, bazy danych, płatności i integracje z systemami, na których już działa twoja firma.</p>
+    </div>
+    <div class="svc">
+      <div class="svc-path mono"><span class="acc">./</span>ops/</div>
+      <h3><span class="t-en">Deployment &amp; maintenance</span><span class="t-pl">Wdrożenie i utrzymanie</span></h3>
+      <p class="t-en">Cloud infrastructure, automated deployments, monitoring, and further development after launch.</p><p class="t-pl">Infrastruktura w chmurze, automatyczne wdrożenia, monitoring i dalszy rozwój po premierze.</p>
+    </div>
+  </div>
+</section>
+
 <section id="work" class="wrap">
-  <div class="sec-head mono"><span class="acc">01</span><h2>apps/</h2><span class="t-en">// ours, start to finish</span><span class="t-pl">// od pomysłu po utrzymanie</span></div>
+  <div class="sec-head mono"><span class="acc">02</span><h2>apps/</h2><span class="t-en">// ours, start to finish</span><span class="t-pl">// od pomysłu po utrzymanie</span></div>
 
   <!-- ══ Let's Settle Up ══ -->
   <article class="entry panel" id="settle">
@@ -408,19 +454,20 @@
     </div>
     <div class="strip">
       <div class="strip-track" role="region" aria-label="Let's Settle Up! — screenshots" tabindex="0">
-        <img src="assets/settle-1.webp" alt="" width="739" height="1600">
-        <img src="assets/settle-2.webp" alt="" width="739" height="1600">
-        <img src="assets/settle-3.webp" alt="" width="739" height="1600">
-        <img src="assets/settle-4.webp" alt="" width="739" height="1600" loading="lazy">
-        <img src="assets/settle-5.webp" alt="" width="739" height="1600" loading="lazy">
-        <img src="assets/settle-6.webp" alt="" width="739" height="1600" loading="lazy">
-        <img src="assets/settle-7.webp" alt="" width="739" height="1600" loading="lazy">
+        <img src="assets/settle-1.webp" alt="" width="946" height="2048">
+        <img src="assets/settle-2.webp" alt="" width="946" height="2048">
+        <img src="assets/settle-3.webp" alt="" width="946" height="2048">
+        <img src="assets/settle-4.webp" alt="" width="946" height="2048" loading="lazy">
+        <img src="assets/settle-5.webp" alt="" width="946" height="2048" loading="lazy">
+        <img src="assets/settle-6.webp" alt="" width="946" height="2048" loading="lazy">
+        <img src="assets/settle-7.webp" alt="" width="946" height="2048" loading="lazy">
         <img src="assets/settle-8.webp" alt="" width="946" height="2048" loading="lazy">
         <img src="assets/settle-9.webp" alt="" width="946" height="2048" loading="lazy">
         <img src="assets/settle-10.webp" alt="" width="946" height="2048" loading="lazy">
         <img src="assets/settle-11.webp" alt="" width="946" height="2048" loading="lazy">
         <img src="assets/settle-12.webp" alt="" width="946" height="2048" loading="lazy">
         <img src="assets/settle-13.webp" alt="" width="946" height="2048" loading="lazy">
+        <img src="assets/settle-14.webp" alt="" width="946" height="2048" loading="lazy">
       </div>
       <div class="strip-ctrl">
         <span><span class="t-en">screenshots</span><span class="t-pl">zrzuty</span> <span class="strip-count" aria-live="polite">01 / 13</span></span>
@@ -512,14 +559,14 @@
 
 <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
 <section class="contact wrap" id="contact">
-  <div class="sec-head mono"><span class="acc">02</span><h2><span class="t-en">contact</span><span class="t-pl">kontakt</span></h2><span class="t-en">// one email away</span><span class="t-pl">// wystarczy jeden mail</span></div>
+  <div class="sec-head mono"><span class="acc">03</span><h2><span class="t-en">contact</span><span class="t-pl">kontakt</span></h2><span class="t-en">// one email away</span><span class="t-pl">// wystarczy jeden mail</span></div>
   <div class="term">
     <div class="panel-bar"><span class="path">~/finecraft/<b>contact</b></span><span class="dim">mailto</span></div>
     <div class="term-body">
       <h3 class="t-en">Got a project? <em>Let's talk.</em></h3>
       <h3 class="t-pl">Zróbmy coś <em>razem.</em></h3>
-      <p class="contact-sub t-en">Got an idea for an app, or looking for someone to build it? We're a small team, so you'll be talking directly to the person who writes the code.</p>
-      <p class="contact-sub t-pl">Masz pomysł na aplikację albo szukasz kogoś, kto ją dla ciebie zrobi? Jesteśmy małym zespołem, więc rozmawiasz bezpośrednio z osobą, która będzie nad nią pracować.</p>
+      <p class="contact-sub t-en">Planning a new product, or need a team to take over an existing system? Tell us what you need. You'll be talking directly to the engineers who will build it.</p>
+      <p class="contact-sub t-pl">Planujesz nowy produkt albo szukasz zespołu, który przejmie istniejący system? Napisz, czego potrzebujesz. Rozmawiasz bezpośrednio z programistami, którzy będą nad nim pracować.</p>
       <a class="cmd" href="mailto:contact@finecraft.dev"><span class="dim">$ mail</span><b>contact@finecraft.dev</b></a>
     </div>
   </div>
@@ -542,11 +589,11 @@
   const META = {
     en: {
       title: 'Finecraft.dev — Software House in Poland',
-      desc:  'A small, independent software house in Poland. We design, build, and ship mobile and web apps. Makers of Let\'s Settle Up, FestPin, and Safe Game.'
+      desc:  'Finecraft is a software house based in Poland. We build custom software: mobile and web apps, business systems, backends, and integrations. Makers of Let\'s Settle Up, FestPin, and Safe Game.'
     },
     pl: {
       title: 'Finecraft.dev — software house z Polski',
-      desc:  'Mała firma programistyczna z Polski. Projektujemy i piszemy aplikacje mobilne oraz serwisy internetowe. Jesteśmy autorami Let\'s Settle Up, FestPin i Safe Game.'
+      desc:  'Finecraft to software house z Polski. Tworzymy oprogramowanie na zamówienie: aplikacje mobilne i webowe, systemy dla firm, backend i integracje. Jesteśmy autorami Let\'s Settle Up, FestPin i Safe Game.'
     }
   };
   function setLang(lang) {
